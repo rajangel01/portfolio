@@ -1,11 +1,10 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { Button } from '@/components/ui/button';
-import { ArrowRight } from 'lucide-react';
 import projects from '@/js/projects';
 
 const placeholderImage = "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjMzc0MTUxIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI1MCUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzlDQTNBRiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZHk9Ii4zZW0iPk5vIEltYWdlPC90ZXh0Pgo8L3N2Zz4K";
+
 
 const ProjectCard = ({ project, index }) => {
   return (
@@ -31,9 +30,8 @@ const ProjectCard = ({ project, index }) => {
           <p className="text-sm text-muted-foreground line-clamp-2 mb-4 flex-grow">
             {project.descryption || ' '}
           </p>
-          <Link to={`/projects`}>
-            
-          </Link>
+          <Link to={`/project-detail/${project.id}`}>Detail Project</Link>
+
         </div>
       </div>
     </motion.div>

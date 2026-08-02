@@ -94,9 +94,9 @@ const Contact = () => {
         }} transition={{
           duration: 0.8
         }} className="col-span-2 lg:col-span-2">
-            <img className="w-[200px]  object-cover rounded-2xl" alt="A patterned armchair in a well-lit room" src="https://res.cloudinary.com/drpeeigze/image/upload/v1777705567/1679551700463_jdvbbx.jpg" />
-            <br /><br />
-            <img className="w-full  object-cover rounded-2xl" alt="A patterned armchair in a well-lit room" src="https://horizons-cdn.hostinger.com/26676123-64da-4908-97dd-37f60454791e/img-20250720-wa0001-gBChe.jpg " />
+            {/* <img className="w-[200px]  object-cover rounded-2xl" alt="me" src="https://res.cloudinary.com/drpeeigze/image/upload/v1777705567/1679551700463_jdvbbx.jpg" /> */}
+            {/* <br /><br /> */}
+            {/* <img className="w-full  object-cover rounded-2xl" alt="me" src="" /> */}
           </motion.div>
           {/* https://res.cloudinary.com/drpeeigze/image/upload/v1777705567/1679551700463_jdvbbx.jpg */}
           {/* https://horizons-cdn.hostinger.com/26676123-64da-4908-97dd-37f60454791e/img-20250720-wa0001-gBChe.jpg */}

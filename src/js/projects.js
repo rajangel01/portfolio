@@ -1,12 +1,12 @@
 const projects = [
     {
         id:1,
-        title:"Free Test Series",
+        title:"GATE CSE Test Series",
         descryption:"A complete full stack project, developed for learning and exploring tech skills, but hosted using a domain so that I can learn hosting and my project can help to some other people also.",
         github:"link",
-        live:"Live Link",
+        live:"https://gateprocs.netlify.app",
         detail:"Project Detail",
-        image:"https://appx-wsb-gcp-mcdn.akamai.net.in/test_series/2023-02-28-0.3197840064313142.jpeg"
+        image:"https://res.cloudinary.com/drpeeigze/image/upload/v1779894490/testfrontimage_ymyr6q.png"
     },
     {
         id:2,

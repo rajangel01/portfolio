@@ -6,6 +6,8 @@ import { ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import Skills from './Skills';
 import projects from '@/js/projects';
+import BHU from "../img/BHU.jpg";
+import image1 from "../img/raj1.jpeg";
 
 const Home = () => {
   const openPDF = () => {
@@ -73,12 +75,12 @@ const Home = () => {
               }} className="relative">
                 <div className="grid grid-cols-2 gap-4">
                   <div className="space-y-4">
-                    <img className="w-full h-64 object-cover rounded-2xl" alt="My Image1" src="https://horizons-cdn.hostinger.com/26676123-64da-4908-97dd-37f60454791e/img20251216092705-cUFIB.jpg" />
-                    <img className="w-full h-48 object-cover rounded-2xl" alt="My Image 2" src="https://horizons-cdn.hostinger.com/26676123-64da-4908-97dd-37f60454791e/1710072909650-Tn8AJ.jpg" />
+                    <img className="w-full h-64 object-cover rounded-2xl" alt="My Image1" src="https://res.cloudinary.com/drpeeigze/image/upload/v1777705567/1679551700463_jdvbbx.jpg" />
+                    <img className="w-full h-48 object-cover rounded-2xl" alt="My Image 2" src="https://res.cloudinary.com/drpeeigze/image/upload/v1785667239/raj1_fhhywc.jpg" />
                   </div>
                   <div className="space-y-4 pt-8">
-                    <img className="w-full h-48 object-cover rounded-2xl" alt="My Image3" src="https://horizons-cdn.hostinger.com/26676123-64da-4908-97dd-37f60454791e/img-20250925-wa0017-CWRwq.jpg" />
-                    <img className="w-full h-64 object-cover rounded-2xl" alt="My Image4" src="https://horizons-cdn.hostinger.com/26676123-64da-4908-97dd-37f60454791e/1752546162404-Xw5ey.jpg" />
+                    <img className="w-full h-48 object-cover rounded-2xl" alt="My Image3" src={BHU} />
+                    <img className="w-full h-64 object-cover rounded-2xl" alt="My Image4" src="https://res.cloudinary.com/drpeeigze/image/upload/v1785666949/raj4_zatqt4.jpg" />
                   </div>
                 </div>
               </motion.div>
@@ -163,7 +165,7 @@ const Home = () => {
               }} transition={{
                 duration: 0.8
               }}>
-                <img className="w-full h-[500px] object-cover rounded-2xl" alt="Stylish room with an orange armchair and a floor lamp" src="https://horizons-cdn.hostinger.com/26676123-64da-4908-97dd-37f60454791e/1752546162404-5XIUj.jpg" />
+                <img className="w-full h-[500px] object-cover rounded-2xl" alt="me" src="https://res.cloudinary.com/drpeeigze/image/upload/v1785667004/raj1_pv7rtj.jpg" />
               </motion.div>
 
               <motion.div initial={{

@@ -1,8 +1,15 @@
-# Rename EcommerceApi to ProjectList Task
+# TODO - Project detail page
 
-## Previous Task Status
-ProductsList → ProjectDetails: COMPLETE
+- [x] Confirm current project list grid links to a non-working route (/project-detail)
 
-## Current Steps:
-- [ ] 1. Create TODO.md (done)
-- [x] 2. Rename src/api/EcommerceApi.js → src/api/ProjectList.js\n- [x] 3. Update internal comment\n- [x] 4. Verify no external usages\n- [x] 5. Test project
+- [x] Create a new page component to render a selected project by id
+
+- [x] Wire React Router route: /project-detail/:id
+
+- [x] Update ProjectDetails card “Detail Project” link to use the correct id route
+
+- [x] Add rich detail UI (hero image, title, long description, tech/features placeholders, GitHub/Live buttons)
+
+- [x] Run dev server / build and verify navigation works
+
+
